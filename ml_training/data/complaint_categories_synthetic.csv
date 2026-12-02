@@ -1,0 +1,181 @@
+text,category
+My parcel arrived four days after the delivery date shown at checkout.,delivery_delay
+The tracking page kept changing the arrival date and the package still has not come.,delivery_delay
+I paid for next day shipping but my order took a full week to arrive.,delivery_delay
+The courier marked the parcel delivered on Tuesday but it showed up on Friday.,delivery_delay
+My grocery delivery missed its time window and arrived after dinner.,delivery_delay
+The replacement order was dispatched late and is now past its estimated arrival.,delivery_delay
+I have been waiting two weeks for the shipment with no delivery update.,delivery_delay
+The delivery estimate passed yesterday and there is no sign of the package.,delivery_delay
+My order was delayed twice and the new date is inconveniently far away.,delivery_delay
+The courier has not brought the parcel even though it reached the local depot.,delivery_delay
+The express delivery option was charged but the box arrived several days late.,delivery_delay
+My birthday gift missed the promised arrival date because shipping was delayed.,delivery_delay
+The order has been stuck in transit since Monday and the delivery date keeps moving.,delivery_delay
+I selected a morning delivery slot but the driver arrived late in the evening.,delivery_delay
+The parcel arrived after the event I ordered it for.,delivery_delay
+I placed the order early but delivery took much longer than the estimate.,delivery_delay
+The shipping status says delayed with no explanation or updated arrival date.,delivery_delay
+My package was sent out late and missed the date promised in the confirmation.,delivery_delay
+The courier postponed my delivery appointment without asking me.,delivery_delay
+I am still waiting for the order that was due at the start of this week.,delivery_delay
+The shipment has not moved for several days and the estimated date has passed.,delivery_delay
+My subscription box arrived a week behind its normal schedule.,delivery_delay
+The delivery driver skipped the scheduled stop and rescheduled it for tomorrow.,delivery_delay
+I paid extra for weekend delivery but the package came on Wednesday.,delivery_delay
+The order left the warehouse late and will not reach me before I travel.,delivery_delay
+The tracking link has shown the same transit scan for five days.,delivery_delay
+My delivery was delayed again after customer service had already confirmed the date.,delivery_delay
+The parcel was due this morning but the courier has not attempted delivery.,delivery_delay
+The delivery window passed and the tracking page now gives no estimated date.,delivery_delay
+My online order took ten days to arrive despite the two day shipping estimate.,delivery_delay
+The glass bottle arrived with a crack across the side of the container.,damaged_product
+The shipping carton was crushed and the lamp shade inside is bent.,damaged_product
+My new phone has a shattered screen from damage during delivery.,damaged_product
+The chair arrived with a deep scratch on the seat and a chipped leg.,damaged_product
+Several plates in the box were broken when I opened the package.,damaged_product
+The book cover is torn and the corners are badly dented from transit.,damaged_product
+The package was wet and the cardboard packaging soaked through to the product.,damaged_product
+My mirror arrived in pieces because the glass broke inside the parcel.,damaged_product
+The corner of the television casing is cracked after shipping.,damaged_product
+The blender jar has a visible chip on its rim straight out of the box.,damaged_product
+The delivery box was punctured and the headphones case inside is scuffed.,damaged_product
+The wooden table top arrived with a large dent along one edge.,damaged_product
+The ceramic mug was smashed and loose shards were inside the wrapping.,damaged_product
+My suitcase came with a broken wheel and a split outer shell.,damaged_product
+The frame is bent and the print is creased from being packed poorly.,damaged_product
+The new cabinet door has a gouge and chipped paint from transport.,damaged_product
+The item was packed in a thin envelope and arrived folded and damaged.,damaged_product
+The screen protector arrived cracked before I even removed the seal.,damaged_product
+The box was badly battered and the speaker grill is dented.,damaged_product
+My vase was cracked around the base when I unpacked it.,damaged_product
+The package contents were crushed under a heavy box during shipping.,damaged_product
+The metal water bottle has a deep dent from the trip to my address.,damaged_product
+The lamp arrived with a snapped arm and scratches on its surface.,damaged_product
+The toy packaging was torn open and the figure inside has a broken hand.,damaged_product
+The leather wallet has a cut across it that was not present in the listing photos.,damaged_product
+The outer box looked fine but the glass bowl inside was cracked.,damaged_product
+My new mirror has a chipped corner and sharp glass exposed.,damaged_product
+The picture frame arrived twisted with the backing detached.,damaged_product
+The book pages are water stained from a wet parcel.,damaged_product
+The kettle body has a dent and scrape that appear to have happened in transit.,damaged_product
+The headphones stopped playing audio in the left ear after two uses.,product_defect
+My new toaster will not heat bread on either setting.,product_defect
+The zipper on the jacket broke the first time I tried to use it.,product_defect
+The vacuum cleaner loses suction even after I cleaned the filter.,product_defect
+The watch battery drains completely within a few hours.,product_defect
+The coffee machine leaks water from underneath every time it runs.,product_defect
+My keyboard repeats keys without being touched and makes typing impossible.,product_defect
+The rechargeable lamp will not hold a charge overnight.,product_defect
+The shoes have a sole that detached after one short walk.,product_defect
+The power adapter overheats and shuts itself off during normal use.,product_defect
+The blender motor turns on but the blades do not spin.,product_defect
+The new router restarts by itself several times each day.,product_defect
+The jacket stitching came apart at the seam after a single wear.,product_defect
+The camera cannot focus even when I follow the setup instructions.,product_defect
+The chair keeps sinking because the height mechanism does not lock.,product_defect
+The touch controls on the microwave stopped responding on day one.,product_defect
+The water filter leaks from its connection when the tap is running.,product_defect
+My new tablet freezes whenever I open the settings menu.,product_defect
+The suitcase handle will not extend even though nothing is obstructing it.,product_defect
+The electric toothbrush no longer vibrates after a week of normal use.,product_defect
+The printer leaves blank lines across every page despite new ink.,product_defect
+The pan coating is peeling off after following the care instructions.,product_defect
+The doorbell camera keeps losing its connection while the internet works.,product_defect
+The hair dryer shuts off after a minute and will not restart until cool.,product_defect
+The watch clasp will not stay closed and opens during wear.,product_defect
+My desk lamp flickers continuously with the supplied bulb.,product_defect
+The standing fan makes a grinding noise and the blades barely turn.,product_defect
+The new backpack strap detached at the stitching after carrying a light load.,product_defect
+The game controller drifts to the left without anyone touching the stick.,product_defect
+The electric kettle does not switch off when the water boils.,product_defect
+I returned the item last week but the refund has not reached my card.,refund_payment
+The order was cancelled but the full amount is still showing as a charge.,refund_payment
+I was billed twice for one purchase and need the extra payment reversed.,refund_payment
+The refund confirmation arrived ten days ago but no money has been credited.,refund_payment
+My receipt shows a different total from the amount taken from my account.,refund_payment
+The store issued credit instead of returning the payment to my original card.,refund_payment
+I paid for the order but the checkout page also charged a service fee twice.,refund_payment
+The refund was for less than the amount I paid for the returned product.,refund_payment
+The payment is still pending even though the order was cancelled immediately.,refund_payment
+My card statement includes a purchase I already received a refund for.,refund_payment
+The refund request says completed but my bank balance has not changed.,refund_payment
+I was charged for an item that the store later marked unavailable.,refund_payment
+The payment terminal timed out but my account was still charged.,refund_payment
+The refund went to an expired card and I cannot access the funds.,refund_payment
+The discount was not applied and I paid more than the checkout total.,refund_payment
+I was charged a subscription renewal after cancelling the service.,refund_payment
+The returned parcel was received but the refund amount is still zero.,refund_payment
+My invoice lists a higher charge than the price shown when I placed the order.,refund_payment
+The same transaction appears twice on my bank statement.,refund_payment
+I have not received reimbursement for the order that the seller cancelled.,refund_payment
+The payment was declined at checkout but the amount was still deducted.,refund_payment
+The refund was sent as store credit without my approval.,refund_payment
+I paid for two items but the invoice charged me for three.,refund_payment
+The refund does not include the delivery charge that I was promised back.,refund_payment
+My account was debited but the order page says payment failed.,refund_payment
+The refund is overdue and the status has not changed since it was approved.,refund_payment
+I was charged the full price after using a valid promotional code.,refund_payment
+The returned item was accepted but I still see the original charge on my account.,refund_payment
+I need the duplicate payment from yesterday reversed to my bank account.,refund_payment
+The tax amount on my receipt was charged twice for this purchase.,refund_payment
+The parcel contained a blue shirt instead of the red shirt I ordered.,wrong_or_missing_item
+One item is missing from the package even though the packing slip lists it.,wrong_or_missing_item
+I ordered two phone cases but only one was inside the box.,wrong_or_missing_item
+The delivery included the wrong shoe size and not the size on my order.,wrong_or_missing_item
+My order arrived without the charger that was included in the product bundle.,wrong_or_missing_item
+The package has someone else's item and none of the towels I purchased.,wrong_or_missing_item
+I received a small coffee maker instead of the large model shown on my receipt.,wrong_or_missing_item
+The parcel is missing the replacement filter from the three piece set.,wrong_or_missing_item
+The color sent was black even though I selected white at checkout.,wrong_or_missing_item
+The box included a left glove but the matching right glove was missing.,wrong_or_missing_item
+I received only one book from the two book order.,wrong_or_missing_item
+The wrong flavor was packed and the variety I chose was not included.,wrong_or_missing_item
+The shipment is missing the screws and bracket needed to assemble the shelf.,wrong_or_missing_item
+My order contained a child's shirt instead of the adult size I purchased.,wrong_or_missing_item
+The parcel has a different model number from the one on my confirmation.,wrong_or_missing_item
+I bought a set of six glasses but only four were packed.,wrong_or_missing_item
+The order arrived with a phone cable instead of the headphones I selected.,wrong_or_missing_item
+The small accessory shown on my invoice was not included in the delivery.,wrong_or_missing_item
+I was sent the floral pattern rather than the plain cover I ordered.,wrong_or_missing_item
+The box contained two left shoes and no right shoe.,wrong_or_missing_item
+The order was supposed to include a stand but the stand was missing.,wrong_or_missing_item
+I selected medium but the parcel contained an extra large jacket.,wrong_or_missing_item
+The package has the wrong book title and is missing the one I paid for.,wrong_or_missing_item
+I ordered three storage bins and only two arrived.,wrong_or_missing_item
+The bundle is missing its advertised remote control.,wrong_or_missing_item
+The delivery contained a blue phone case instead of the green one I chose.,wrong_or_missing_item
+The parcel had the wrong size of detergent and the requested bottle was absent.,wrong_or_missing_item
+The first aid kit arrived without the bandages listed on the contents page.,wrong_or_missing_item
+The wrong replacement part was sent and it does not match my appliance.,wrong_or_missing_item
+My package included the wrong brand of coffee and left out the decaf bags.,wrong_or_missing_item
+I have contacted support three times and nobody has replied to my messages.,customer_service
+The representative ended the chat before answering my question.,customer_service
+I was transferred between departments and had to explain the issue each time.,customer_service
+The phone queue disconnected me after I waited for nearly an hour.,customer_service
+The agent was rude and refused to explain the return process.,customer_service
+I sent the requested documents but support keeps asking me to start over.,customer_service
+The help desk gave me conflicting answers about the same policy.,customer_service
+My email to customer care has been unanswered for more than a week.,customer_service
+The chatbot looped through the same options and never offered a person.,customer_service
+The staff member would not let me finish describing what went wrong.,customer_service
+Support closed my case without checking whether the problem was resolved.,customer_service
+I was promised a callback but no one from the service team called.,customer_service
+The store associate ignored my question and continued helping other shoppers.,customer_service
+The agent could not explain the warranty terms and sent me to another team.,customer_service
+It took several attempts to get customer care to acknowledge my complaint.,customer_service
+The representative blamed me instead of helping find a solution.,customer_service
+I waited on hold for forty minutes and then the call was disconnected.,customer_service
+The support page says to contact a department but provides no working contact details.,customer_service
+Customer service has not updated my case despite my follow up messages.,customer_service
+The agent promised to investigate but never sent the promised update.,customer_service
+I received an automated reply that did not address any part of my question.,customer_service
+The staff member spoke over me and would not listen to the concern.,customer_service
+My support ticket was marked solved while I was still waiting for assistance.,customer_service
+The service team gave me instructions that do not work and did not follow up.,customer_service
+I had to repeat the order details to four different support representatives.,customer_service
+The manager refused to review the complaint or explain the decision.,customer_service
+I asked for help in store and the employee told me to figure it out online.,customer_service
+The live chat agent disappeared while I was answering their questions.,customer_service
+Customer care has not responded to the voicemail I left on Monday.,customer_service
+The support team sent my question to the wrong department twice.,customer_service

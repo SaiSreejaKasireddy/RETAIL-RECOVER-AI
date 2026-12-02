@@ -1,0 +1,20 @@
+{
+  "accuracy": 0.8611111111111112,
+  "categories": [
+    "delivery_delay",
+    "damaged_product",
+    "product_defect",
+    "refund_payment",
+    "wrong_or_missing_item",
+    "customer_service"
+  ],
+  "dataset_size": 180,
+  "evaluation_scope": "synthetic demonstration data only",
+  "f1_macro": 0.857808857808858,
+  "precision_macro": 0.861904761904762,
+  "random_state": 42,
+  "recall_macro": 0.8611111111111112,
+  "test_size": 36,
+  "test_size_fraction": 0.2,
+  "train_size": 144
+}
